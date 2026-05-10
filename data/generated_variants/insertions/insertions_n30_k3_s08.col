@@ -1,0 +1,46 @@
+c FILE: 2-Insertions_3.col
+c SOURCE: M. Caramia (caramia@iac.rm.cnr.it) and P. Dell'Olmo (paolo.dellolmo@uniroma1.it)
+c DESCRIPTION: 2-Insertions graph of order 3%
+c generated induced-subgraph variant
+p edge 30 41
+e 1 8
+e 1 10
+e 2 4
+e 2 8
+e 2 12
+e 3 5
+e 3 10
+e 4 9
+e 4 13
+e 5 6
+e 5 11
+e 5 14
+e 6 13
+e 7 16
+e 7 17
+e 8 15
+e 9 16
+e 9 19
+e 10 15
+e 10 18
+e 11 17
+e 11 21
+e 12 20
+e 13 19
+e 13 22
+e 14 20
+e 14 21
+e 15 24
+e 15 26
+e 16 23
+e 16 25
+e 17 23
+e 17 27
+e 18 26
+e 19 25
+e 19 29
+e 20 28
+e 20 30
+e 21 27
+e 21 30
+e 22 29

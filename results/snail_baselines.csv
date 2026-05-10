@@ -1,0 +1,11 @@
+label,instance,colors,status,exit_code,nb_unit,nb_back,nb_branche,nb_delete_clauses,nb_clause_used,nb_clauses,nb_clause_unsatisfied,max_clause_length,min_clause_length,avg_clause_length,seconds
+toy_triangle_non,data/toy/triangle.col,2,noncolorable,1,1,1,1,0,0,2,0,1,1,0,0.183
+myciel3_non,data/dimacs/cmu/myciel3.col,3,noncolorable,1,18,5,5,0,4,6,0,6,1,3,0.201
+myciel3_yes,data/dimacs/cmu/myciel3.col,4,colorable,1,1,0,10,0,0,1,0,0,44,0,0.196
+myciel4_non,data/dimacs/cmu/myciel4.col,4,noncolorable,1,400,77,82,0,101,78,17,23,1,12,0.200
+mug88_1_non,data/dimacs/npbench/mug88_1.col,3,unknown,3221225477,,,,,,,,,,,
+mug88_1_yes,data/dimacs/npbench/mug88_1.col,4,unknown,3221225477,,,,,,,,,,,
+1_fullins_3_non,data/dimacs/npbench/1-FullIns_3.col,3,noncolorable,1,29,4,5,0,3,5,0,3,1,2,0.189
+1_fullins_3_yes,data/dimacs/npbench/1-FullIns_3.col,4,colorable,1,4,0,26,0,0,1,0,0,120,0,0.216
+3_insertions_3_non,data/dimacs/npbench/3-Insertions_3.col,3,noncolorable,1,7951,813,960,0,3366,814,544,34,1,16,0.209
+3_insertions_3_yes,data/dimacs/npbench/3-Insertions_3.col,4,colorable,1,1,0,55,0,0,1,0,0,224,0,0.207

@@ -1,0 +1,57 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Native build outputs
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+
+# LaTeX / Pandoc build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Local generated paper builds
+dynamic_quantum_graph_coloring.tex
+dynamic_quantum_graph_coloring.pdf
+dynamic_quantum_graph_coloring_standalone.*
+saturation_guided_graph_coloring*.*
+out.pdf
+
+# Large generated traces/logs that can be reproduced
+results/snail_logs/
+results/snail_traces/
+
+# Paper drafts and internal working notes
+main.md
+refs.bib
+APPENDIX.md
+PUBLIC_READINESS.md
+README_REPRODUCE.md
+SUPPLEMENT.md
+encoding_spec.md
+findings.md
+gate_plan.md
+paper_outline.md
+positioning_note.md
+progress.md
+quantitative_model.md
+research_notes.md
+static_quantum_baselines.md
+task_plan.md
+
+# Keep summary CSV/MD result tables tracked if desired; ignore accidental temp files
+*.tmp
+*.bak
+results/generated_variant_traces/
